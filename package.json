@@ -1,0 +1,26 @@
+{
+  "name": "cartoonification",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "backend": "python backend/app.py",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nani-tyson/Artoonify.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nani-tyson/Artoonify/issues"
+  },
+  "homepage": "https://github.com/nani-tyson/Artoonify#readme"
+}
